@@ -3,21 +3,24 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>◈ SARVAM</title>
+<title>SARVAM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   --accent:#b6e5cf;
   --bg:#000000;--sbg:#000000;--surf:#000000;
   --bdr:rgba(255,255,255,0.28);
-  --txt:#ffffff;--txt2:rgba(255,255,255,0.55);
-  --font:'Courier New',Consolas,monospace;
+  --txt:var(--accent);--txt2:color-mix(in srgb, var(--accent) 62%, transparent);
+  --font:'Times New Roman',Times,serif;
   --r:0px;--rb:0px;
   --soft:color-mix(in srgb, var(--accent) 16%, transparent);
   --line:color-mix(in srgb, var(--accent) 45%, transparent);
 }
 html{background:var(--bg)}
-body{font-family:var(--font);font-size:13px;background:var(--bg);color:var(--txt);height:100vh;display:flex;overflow:hidden}
+body{font-family:var(--font);font-size:17px;background:var(--bg);color:var(--txt);height:100vh;display:flex;overflow:hidden}
 ::selection{background:var(--accent);color:#000}
 ::-webkit-scrollbar{width:3px}::-webkit-scrollbar-track{background:transparent}
 ::-webkit-scrollbar-thumb{background:var(--line)}
@@ -35,33 +38,33 @@ body{font-family:var(--font);font-size:13px;background:var(--bg);color:var(--txt
 #sidebar.expanded{flex:0 0 224px;width:224px;min-width:224px}
 .sb-head{padding:12px 10px;border-bottom:1px solid var(--bdr);flex-shrink:0;overflow:hidden}
 .sb-logo{display:flex;align-items:center;gap:6px;white-space:nowrap}
-.sb-logo .sb-mark{font-size:15px;color:var(--accent)}
-.sb-logo .sb-name{display:none;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent)}
+.sb-logo .sb-mark{font-size:20px;color:var(--accent)}
+.sb-logo .sb-name{display:none;font-size:16px;font-weight:700;letter-spacing:.12em;color:var(--accent)}
 #sidebar.expanded .sb-logo .sb-name{display:inline}
-.sb-sub{display:none;font-size:8px;color:var(--txt2);margin-top:3px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.sb-sub{display:none;font-size:10px;color:var(--txt2);margin-top:3px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
 #sidebar.expanded .sb-sub{display:block}
 .nav-list{flex:1;overflow-y:auto;overflow-x:hidden;padding:4px 0}
 .nav-item{display:flex;align-items:center;width:100%;background:none;border:none;
-  font-family:var(--font);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  font-family:var(--font);font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
   color:var(--txt2);padding:11px 0;cursor:pointer;text-align:left;white-space:nowrap;overflow:hidden}
 .nav-item:hover,.nav-item.active{background:var(--accent);color:#000}
-.nav-icon{flex:0 0 54px;width:54px;text-align:center;font-size:15px;line-height:1}
+.nav-icon{flex:0 0 54px;width:54px;text-align:center;font-size:20px;line-height:1}
 .nav-label{display:none}
 #sidebar.expanded .nav-label{display:inline}
 .sb-bottom{border-top:1px solid var(--bdr);flex-shrink:0}
 .sb-section{padding:10px 12px;border-bottom:1px solid var(--bdr)}
-.session-name{font-size:11px;color:var(--accent);font-weight:700;letter-spacing:.05em;padding:2px 0 0;text-transform:uppercase}
-.session-meta{font-size:9px;color:var(--txt2);margin-bottom:6px;letter-spacing:.06em;text-transform:uppercase}
+.session-name{font-size:14px;color:var(--accent);font-weight:700;letter-spacing:.05em;padding:2px 0 0;text-transform:uppercase}
+.session-meta{font-size:12px;color:var(--txt2);margin-bottom:6px;letter-spacing:.06em;text-transform:uppercase}
 .session-row{display:flex;gap:4px;align-items:center;margin-bottom:3px}
 .session-btn{flex:1;background:none;border:1px solid var(--bdr);
-  color:var(--txt2);font-family:var(--font);font-size:10px;padding:4px 6px;cursor:pointer;
+  color:var(--txt2);font-family:var(--font);font-size:13px;padding:4px 6px;cursor:pointer;
   text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .session-btn:hover,.session-btn.active{border-color:var(--accent);color:#000;background:var(--accent)}
 .session-del{background:none;border:1px solid var(--bdr);
-  color:var(--txt2);font-family:var(--font);font-size:10px;padding:4px 6px;cursor:pointer;flex-shrink:0}
+  color:var(--txt2);font-family:var(--font);font-size:13px;padding:4px 6px;cursor:pointer;flex-shrink:0}
 .session-del:hover{border-color:var(--accent);color:var(--accent)}
 .sb-input{width:100%;background:none;border:1px solid var(--bdr);
-  color:var(--txt);font-family:var(--font);font-size:11px;
+  color:var(--txt);font-family:var(--font);font-size:14px;
   padding:5px 8px;margin-bottom:5px}
 .sb-input:focus{outline:none;border-color:var(--accent)}
 
@@ -78,78 +81,78 @@ body{font-family:var(--font);font-size:13px;background:var(--bg);color:var(--txt
 .msg-assistant{display:flex;align-items:flex-start;gap:8px;margin:2px 0}
 .bubble-user{background:var(--accent);border:1px solid var(--accent);color:#000;
   padding:10px 14px;max-width:78%;
-  font-size:13px;line-height:1.65;word-break:break-word}
+  font-size:17px;line-height:1.65;word-break:break-word}
 .bubble-assistant{background:var(--bg);border:1px solid var(--line);
   padding:12px 16px;max-width:78%;
-  font-size:13px;line-height:1.75;color:var(--txt);word-break:break-word}
+  font-size:17px;line-height:1.75;color:var(--txt);word-break:break-word}
 .bubble-assistant:hover{border-color:var(--accent)}
 .avatar{width:28px;height:28px;background:var(--bg);
   border:1px solid var(--accent);color:var(--accent);display:flex;align-items:center;
-  justify-content:center;font-size:13px;flex-shrink:0}
+  justify-content:center;font-size:17px;flex-shrink:0}
 .msg-actions{display:flex;gap:4px;margin-top:6px}
 .msg-btn{background:none;border:1px solid var(--bdr);
-  color:var(--txt2);font-size:11px;padding:2px 7px;cursor:pointer;font-family:var(--font)}
+  color:var(--txt2);font-size:14px;padding:2px 7px;cursor:pointer;font-family:var(--font)}
 .msg-btn:hover{border-color:var(--accent);color:#000;background:var(--accent)}
 .tr-block{background:var(--bg);border:1px solid var(--bdr);border-left:3px solid var(--accent);
   padding:12px 14px;margin-top:8px}
-.tr-block-label{font-size:10px;color:var(--txt2);letter-spacing:.08em;margin-bottom:6px;text-transform:uppercase}
-.tr-block-text{font-size:14px;color:var(--txt);line-height:1.7}
+.tr-block-label{font-size:13px;color:var(--txt2);letter-spacing:.08em;margin-bottom:6px;text-transform:uppercase}
+.tr-block-text{font-size:18px;color:var(--txt);line-height:1.7}
 .tr-picker{display:flex;gap:6px;margin-top:6px;align-items:center;flex-wrap:wrap}
 .tr-picker select{background:var(--bg);border:1px solid var(--bdr);color:var(--txt);
-  font-family:var(--font);font-size:11px;padding:3px 6px;cursor:pointer}
+  font-family:var(--font);font-size:14px;padding:3px 6px;cursor:pointer}
 
 .chat-bottom{flex-shrink:0;padding-top:10px;border-top:1px solid var(--bdr)}
-.chat-hint{font-size:10px;color:var(--txt2);margin-bottom:8px;letter-spacing:.05em;text-transform:uppercase}
+.chat-hint{font-size:13px;color:var(--txt2);margin-bottom:8px;letter-spacing:.05em;text-transform:uppercase}
 .chat-hint code{color:var(--accent);background:none;border:1px solid var(--bdr);padding:1px 4px}
 .input-row{display:flex;gap:8px;align-items:flex-end}
 #chat-input{flex:1;background:var(--bg);border:1px solid var(--accent);
-  color:var(--txt);font-family:var(--font);font-size:13px;
+  color:var(--txt);font-family:var(--font);font-size:17px;
   padding:10px 14px;resize:none;min-height:44px;max-height:140px;line-height:1.5}
 #chat-input:focus{outline:none;box-shadow:4px 4px 0 var(--soft)}
 #chat-input::placeholder{color:var(--txt2)}
 #send-btn{background:var(--bg);border:1px solid var(--accent);
-  color:var(--accent);font-family:var(--font);font-size:12px;font-weight:700;
+  color:var(--accent);font-family:var(--font);font-size:16px;font-weight:700;
   letter-spacing:.08em;text-transform:uppercase;padding:10px 18px;cursor:pointer;flex-shrink:0}
 #send-btn:hover{background:var(--accent);color:#000}
-.token-info{font-size:10px;color:var(--txt2);margin-top:4px;letter-spacing:.05em;text-transform:uppercase}
+.token-info{font-size:13px;color:var(--txt2);margin-top:4px;letter-spacing:.05em;text-transform:uppercase}
 .token-bar{height:6px;background:var(--bg);border:1px solid var(--bdr);margin-top:3px;overflow:hidden}
 .token-bar-fill{height:100%;background:var(--accent)}
 
 .empty-state{padding:40px 0 24px}
-.empty-title{font-size:1.5rem;font-weight:700;color:var(--txt);letter-spacing:-.02em}
-.empty-sub{color:var(--txt2);font-size:11px;margin-top:6px;letter-spacing:.05em;text-transform:uppercase}
+.empty-title{font-size:1.88rem;font-weight:700;color:var(--txt);letter-spacing:-.02em}
+.empty-sub{color:var(--txt2);font-size:14px;margin-top:6px;letter-spacing:.05em;text-transform:uppercase}
 .suggestions{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
 .sug-btn{background:var(--bg);border:1px solid var(--accent);
-  color:var(--txt2);font-family:var(--font);font-size:10px;font-weight:700;letter-spacing:.05em;
+  color:var(--txt2);font-family:var(--font);font-size:13px;font-weight:700;letter-spacing:.05em;
   text-transform:uppercase;padding:10px;cursor:pointer;text-align:left;line-height:1.4}
 .sug-btn:hover{background:var(--accent);color:#000}
 
 .memory-badge{display:inline-flex;align-items:center;gap:5px;background:var(--bg);
   border:1px solid var(--accent);color:var(--accent);
-  font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;margin-bottom:10px}
+  font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;margin-bottom:10px}
 .cmd-result{background:var(--bg);border:1px solid var(--bdr);border-left:3px solid var(--accent);
-  padding:10px 14px;margin:7px 0;font-size:13px;line-height:1.7;color:var(--txt)}
-.cmd-label{font-size:9px;color:var(--txt2);letter-spacing:.1em;margin-bottom:6px;text-transform:uppercase}
+  padding:10px 14px;margin:7px 0;font-size:17px;line-height:1.7;color:var(--txt)}
+.cmd-label{font-size:12px;color:var(--txt2);letter-spacing:.1em;margin-bottom:6px;text-transform:uppercase}
 .shimmer{border:1px solid var(--bdr);padding:18px 20px;margin:4px 0}
 .shimmer-line{height:9px;margin-bottom:9px;background:var(--bdr);animation:shimmer 1.4s ease-in-out infinite}
 .shimmer-line.short{width:55%}.shimmer-line.medium{width:78%}.shimmer-line.long{width:92%}
 
 /* GENERIC TAB STYLES */
 .tab-header{padding:20px 0 12px;font-size:.85rem;font-weight:700;color:var(--accent);letter-spacing:.12em;text-transform:uppercase}
-.section-label{font-size:10px;font-weight:700;color:var(--txt2);letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px;margin-top:12px}
+.section-label{font-size:13px;font-weight:700;color:var(--txt2);letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px;margin-top:12px}
 .divider{border:none;border-top:1px solid var(--line);margin:14px 0}
 textarea.big{width:100%;background:var(--bg);border:1px solid var(--bdr);
-  color:var(--txt);font-family:var(--font);font-size:12px;padding:10px 12px;resize:vertical;min-height:120px}
+  color:var(--txt);font-family:var(--font);font-size:16px;padding:10px 12px;resize:vertical;min-height:120px}
 textarea.big:focus{outline:none;border-color:var(--accent)}
 input.field{background:var(--bg);border:1px solid var(--bdr);
-  color:var(--txt);font-family:var(--font);font-size:12px;padding:8px 10px;width:100%}
+  color:var(--txt);font-family:var(--font);font-size:16px;padding:8px 10px;width:100%}
 input.field:focus{outline:none;border-color:var(--accent)}
 input.field::placeholder{color:var(--txt2)}
 select.field{background:var(--bg);border:1px solid var(--bdr);
-  color:var(--txt);font-family:var(--font);font-size:12px;padding:8px 10px;cursor:pointer}
+  color:var(--txt);font-family:var(--font);font-size:16px;padding:8px 10px;cursor:pointer}
 select.field:focus{outline:none;border-color:var(--accent)}
 .btn{background:var(--bg);border:1px solid var(--accent);
-  color:var(--accent);font-family:var(--font);font-size:10px;font-weight:700;letter-spacing:.08em;
+  color:var(--accent);font-family:var(--font);font-size:13px;font-weight:700;letter-spacing:.08em;
   text-transform:uppercase;padding:6px 13px;cursor:pointer}
 .btn:hover{background:var(--accent);color:#000}
 .btn.danger{border-color:var(--bdr);color:var(--txt2)}
@@ -157,26 +160,26 @@ select.field:focus{outline:none;border-color:var(--accent)}
 .btn-row{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
 .metric-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:10px 0}
 .metric-card{background:var(--bg);border:1px solid var(--accent);padding:10px 12px;box-shadow:4px 4px 0 var(--soft)}
-.metric-val{font-size:1.2rem;font-weight:700;color:var(--accent)}
-.metric-lbl{font-size:9px;color:var(--txt2);margin-top:2px;letter-spacing:.08em;text-transform:uppercase}
+.metric-val{font-size:1.5rem;font-weight:700;color:var(--accent)}
+.metric-lbl{font-size:12px;color:var(--txt2);margin-top:2px;letter-spacing:.08em;text-transform:uppercase}
 .result-box{background:var(--bg);border:1px solid var(--accent);border-left:3px solid var(--accent);
-  padding:14px 16px;margin-top:10px;font-size:13px;line-height:1.75;color:var(--txt)}
-.result-lbl{font-size:9px;color:var(--txt2);letter-spacing:.1em;margin-bottom:8px;text-transform:uppercase}
+  padding:14px 16px;margin-top:10px;font-size:17px;line-height:1.75;color:var(--txt)}
+.result-lbl{font-size:12px;color:var(--txt2);letter-spacing:.1em;margin-bottom:8px;text-transform:uppercase}
 code{background:none;border:1px solid var(--bdr);color:var(--accent);padding:1px 5px;font-family:var(--font)}
 
 /* SETTINGS */
 .two-col{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
 .slider-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
-.slider-row label{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--txt2);min-width:50px}
+.slider-row label{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--txt2);min-width:50px}
 .slider-row input[type=range]{flex:1;accent-color:var(--accent)}
-.slider-row span{font-size:11px;color:var(--txt);min-width:32px;text-align:right}
+.slider-row span{font-size:14px;color:var(--txt);min-width:32px;text-align:right}
 .toggle-row{display:flex;align-items:center;justify-content:space-between;
   padding:6px 0;border-bottom:1px solid var(--bdr)}
-.toggle-row label{font-size:12px;color:var(--txt2)}
+.toggle-row label{font-size:16px;color:var(--txt2)}
 input[type=checkbox]{accent-color:var(--accent);width:14px;height:14px;cursor:pointer}
 .palette-strip{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .palette-chip{width:32px;height:32px;border:1px solid var(--bdr)}
-.palette-note{font-size:9px;color:var(--txt2);margin-top:8px;letter-spacing:.08em;text-transform:uppercase}
+.palette-note{font-size:12px;color:var(--txt2);margin-top:8px;letter-spacing:.08em;text-transform:uppercase}
 .preset-select{display:flex;flex-direction:column;gap:5px;margin-bottom:8px}
 .preset-select select{width:100%}
 
@@ -187,17 +190,17 @@ input[type=checkbox]{accent-color:var(--accent);width:14px;height:14px;cursor:po
 .bar{background:var(--line);flex:1;min-width:10px;cursor:default;position:relative}
 .bar:hover{background:var(--accent)}
 .bar-tip{position:absolute;top:-22px;left:50%;transform:translateX(-50%);
-  font-size:9px;color:var(--txt2);white-space:nowrap;display:none}
+  font-size:12px;color:var(--txt2);white-space:nowrap;display:none}
 .bar:hover .bar-tip{display:block}
 .chart-x{display:flex;gap:4px;margin-top:4px}
-.chart-x span{flex:1;font-size:8px;color:var(--txt2);text-align:center;min-width:10px;overflow:hidden;text-overflow:ellipsis}
+.chart-x span{flex:1;font-size:10px;color:var(--txt2);text-align:center;min-width:10px;overflow:hidden;text-overflow:ellipsis}
 
 /* FAVOURITES */
 .fav-item{background:var(--bg);border:1px solid var(--accent);
   padding:12px 14px;margin-bottom:8px}
 .fav-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
-.fav-meta{font-size:10px;color:var(--txt2);letter-spacing:.06em;text-transform:uppercase}
-.fav-body{font-size:12px;line-height:1.7;color:var(--txt);max-height:100px;overflow:hidden;
+.fav-meta{font-size:13px;color:var(--txt2);letter-spacing:.06em;text-transform:uppercase}
+.fav-body{font-size:16px;line-height:1.7;color:var(--txt);max-height:100px;overflow:hidden;
   text-overflow:ellipsis;white-space:pre-wrap}
 
 /* TEMPLATES */
@@ -205,22 +208,22 @@ input[type=checkbox]{accent-color:var(--accent);width:14px;height:14px;cursor:po
 .tmpl-card{background:var(--bg);border:1px solid var(--bdr);
   padding:10px 12px;cursor:pointer;position:relative}
 .tmpl-card:hover,.tmpl-card.selected{border-color:var(--accent);box-shadow:4px 4px 0 var(--soft)}
-.tmpl-card-name{font-size:12px;color:var(--txt);font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:5px}
+.tmpl-card-name{font-size:16px;color:var(--txt);font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:5px}
 .tmpl-tags{display:flex;flex-wrap:wrap;gap:3px;margin-bottom:5px}
 .tag{display:inline-block;background:none;border:1px solid var(--line);
-  color:var(--accent);font-size:9px;letter-spacing:.06em;text-transform:uppercase;padding:1px 6px}
-.tmpl-preview{font-size:11px;color:var(--txt2);line-height:1.5}
+  color:var(--accent);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:1px 6px}
+.tmpl-preview{font-size:14px;color:var(--txt2);line-height:1.5}
 .tmpl-use{position:absolute;top:8px;right:8px;background:var(--bg);border:1px solid var(--bdr);
-  color:var(--txt2);font-family:var(--font);font-size:10px;
+  color:var(--txt2);font-family:var(--font);font-size:13px;
   padding:2px 6px;cursor:pointer}
 .tmpl-use:hover{border-color:var(--accent);color:var(--accent)}
-.cat-label{font-size:10px;font-weight:700;color:var(--txt2);letter-spacing:.1em;margin:16px 0 8px;text-transform:uppercase}
+.cat-label{font-size:13px;font-weight:700;color:var(--txt2);letter-spacing:.1em;margin:16px 0 8px;text-transform:uppercase}
 
 /* VOICE */
 .voice-panel{background:var(--bg);border:1px solid var(--accent);padding:20px;text-align:center;margin-bottom:10px;box-shadow:8px 8px 0 var(--soft)}
 .mic-btn{width:64px;height:64px;background:var(--bg);
   border:1px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;
-  font-size:24px;cursor:pointer;margin:0 auto 12px}
+  font-size:31px;cursor:pointer;margin:0 auto 12px}
 .mic-btn:hover,.mic-btn.active{background:var(--accent);color:#000}
 .mic-btn.active{animation:pulse 1s infinite}
 .tts-section{background:var(--bg);border:1px solid var(--bdr);padding:16px}
@@ -230,25 +233,25 @@ audio{width:100%;margin-top:8px;filter:invert(0.85) hue-rotate(160deg) saturate(
 .drop-zone{background:var(--bg);border:1px dashed var(--accent);
   padding:40px 20px;text-align:center;cursor:pointer}
 .drop-zone:hover,.drop-zone.dragover{background:var(--soft)}
-.drop-icon{font-size:32px;margin-bottom:8px}
-.drop-label{font-size:12px;color:var(--txt)}
+.drop-icon{font-size:42px;margin-bottom:8px}
+.drop-label{font-size:16px;color:var(--txt)}
 .file-list{margin-top:12px;display:flex;flex-direction:column;gap:6px}
 .file-item{background:var(--bg);border:1px solid var(--bdr);
   padding:8px 12px;display:flex;align-items:center;justify-content:space-between}
-.file-name{font-size:12px;color:var(--txt)}
-.file-size{font-size:10px;color:var(--txt2)}
+.file-name{font-size:16px;color:var(--txt)}
+.file-size{font-size:13px;color:var(--txt2)}
 
 /* SEARCH */
 .search-result{background:var(--bg);border:1px solid var(--bdr);border-left:3px solid var(--accent);
   padding:12px 14px;margin-bottom:8px}
-.search-role{font-size:9px;font-weight:700;color:var(--txt2);letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px}
-.search-snippet{font-size:12px;color:var(--txt);line-height:1.7}
+.search-role{font-size:12px;font-weight:700;color:var(--txt2);letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px}
+.search-snippet{font-size:16px;color:var(--txt);line-height:1.7}
 mark{background:var(--accent);color:#000;padding:0 2px}
 
 /* TRANSLATE TAB */
 .lang-row{display:grid;grid-template-columns:1fr 40px 1fr;gap:8px;align-items:center;margin:10px 0}
 .swap-btn{background:none;border:1px solid var(--accent);width:32px;height:32px;
-  color:var(--accent);cursor:pointer;font-size:14px;display:flex;align-items:center;justify-content:center;
+  color:var(--accent);cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;
   align-self:center;margin-top:20px}
 .swap-btn:hover{background:var(--accent);color:#000}
 
@@ -258,11 +261,11 @@ mark{background:var(--accent);color:#000;padding:0 2px}
 
 /* SEARCH BAR TOP */
 #search-input-chat{display:none}
-.session-label{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:10px;font-weight:700;color:var(--txt2);letter-spacing:.08em;text-transform:uppercase}
+.session-label{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:13px;font-weight:700;color:var(--txt2);letter-spacing:.08em;text-transform:uppercase}
 .session-label span{color:var(--accent)}
 
 /* STATUS MSG */
-.status-msg{font-size:11px;padding:8px 12px;border:1px solid var(--bdr);margin-top:6px;line-height:1.5;color:var(--txt)}
+.status-msg{font-size:14px;padding:8px 12px;border:1px solid var(--bdr);margin-top:6px;line-height:1.5;color:var(--txt)}
 .status-msg.info{border-color:var(--accent);color:var(--accent)}
 .status-msg.warn{border-color:#f7d3b8;color:#f7d3b8}
 .status-msg.error{border-color:#ee8d96;color:#ee8d96}
@@ -281,6 +284,13 @@ html[data-theme="light"] .session-del:hover{background:rgba(0,0,0,0.08);border-c
 html[data-theme="light"] .msg-btn:hover{background:#000;color:var(--accent);border-color:#000}
 html[data-theme="light"] .sug-btn:hover{background:#000;color:var(--accent)}
 html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
+
+/* ---- material symbols ---- */
+.msym{font-family:'Material Symbols Outlined';font-weight:normal;font-style:normal;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;word-wrap:normal;direction:ltr;font-variation-settings:'FILL' 0,'wght' 500,'GRAD' 0,'opsz' 24;-webkit-font-smoothing:antialiased;user-select:none}
+.nav-icon .msym{font-size:22px;vertical-align:middle}
+.tab-header .msym{font-size:1.05em;vertical-align:-0.12em;margin-right:8px}
+.btn .msym,.sug-btn .msym,.msg-btn .msym{font-size:1.05em;vertical-align:-0.15em;margin-right:4px}
+.sb-mark .msym{font-size:26px}
 </style>
 </head>
 <body>
@@ -288,7 +298,7 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
 <!-- ═══ SIDEBAR ═══ -->
 <nav id="sidebar">
   <div class="sb-head">
-    <div class="sb-logo"><span class="sb-mark">◈</span><span class="sb-name">SARVAM</span></div>
+    <div class="sb-logo"><span class="sb-mark"><span class="msym">graphic_eq</span></span><span class="sb-name">SARVAM</span></div>
     <div class="sb-sub">powered by sarvam ai</div>
   </div>
   <div class="nav-list" id="nav-list"></div>
@@ -298,15 +308,15 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
       <div class="session-meta" id="cur-sess-meta">0 messages</div>
       <div style="display:flex;gap:4px;margin-bottom:5px">
         <input class="sb-input" id="new-sess-input" placeholder="new session…" style="flex:1"/>
-        <button class="btn" id="new-sess-btn" style="flex-shrink:0;padding:4px 8px;font-size:13px">＋</button>
+        <button class="btn" id="new-sess-btn" style="flex-shrink:0;padding:4px 8px;font-size:17px"><span class="msym">add</span></button>
       </div>
       <div id="session-list"></div>
-      <button class="btn" id="export-chat-btn" style="width:100%;margin-top:4px;font-size:10px;display:none">↓ export chat</button>
+      <button class="btn" id="export-chat-btn" style="width:100%;margin-top:4px;font-size:13px;display:none"><span class="msym">download</span> export chat</button>
     </div>
     <div class="sb-bottom">
-      <button class="nav-item" id="nav-settings-btn" title="Settings"><span class="nav-icon">⚙</span><span class="nav-label">Settings</span></button>
-      <button class="nav-item" id="theme-toggle-btn" title="Toggle light / dark mode"><span class="nav-icon">◐</span><span class="nav-label" id="theme-toggle-label">Light mode</span></button>
-      <button class="nav-item" id="sidebar-toggle" title="Expand / collapse"><span class="nav-icon" id="sidebar-toggle-icon">›</span><span class="nav-label">Menu</span></button>
+      <button class="nav-item" id="nav-settings-btn" title="Settings"><span class="nav-icon"><span class="msym">settings</span></span><span class="nav-label">Settings</span></button>
+      <button class="nav-item" id="theme-toggle-btn" title="Toggle light / dark mode"><span class="nav-icon"><span class="msym" id="theme-toggle-msym">light_mode</span></span><span class="nav-label" id="theme-toggle-label">Light mode</span></button>
+      <button class="nav-item" id="sidebar-toggle" title="Expand / collapse"><span class="nav-icon" id="sidebar-toggle-icon"><span class="msym" id="sidebar-toggle-msym">chevron_right</span></span><span class="nav-label">Menu</span></button>
     </div>
   </div>
 </nav>
@@ -319,18 +329,18 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
     <div id="chat-messages">
       <div class="empty-state" id="empty-state">
         <div class="empty-title">what do you need?</div>
-        <div class="empty-sub">open ⚙ Settings → paste api key → start chatting</div>
+        <div class="empty-sub">open Settings → paste api key → start chatting</div>
         <div class="suggestions" id="suggestions"></div>
       </div>
     </div>
     <div class="chat-bottom" style="flex-shrink:0;padding:10px 0 14px">
-      <div class="memory-badge" id="memory-badge" style="display:none">🧠 MEMORY ACTIVE — <span id="memory-words">0</span> words compressed</div>
+      <div class="memory-badge" id="memory-badge" style="display:none"><span class="msym">psychology</span> MEMORY ACTIVE — <span id="memory-words">0</span> words compressed</div>
       <div id="cmd-result-area"></div>
       <div class="chat-hint">type <code>/help</code> for commands &nbsp;·&nbsp; <code>/translate</code> &nbsp; <code>/summarise</code> &nbsp; <code>/speak</code> &nbsp; <code>/clear</code> &nbsp; <code>/stats</code></div>
       <div class="session-label">SESSION: <span id="chat-sess-name">Chat 1</span></div>
       <div class="input-row">
         <textarea id="chat-input" rows="1" placeholder="ask anything…"></textarea>
-        <button id="send-btn">send ↗</button>
+        <button id="send-btn">send <span class="msym">north_east</span></button>
       </div>
       <div class="token-info"><span id="tok-count">~0 tokens</span></div>
       <div class="token-bar"><div class="token-bar-fill" id="tok-fill" style="width:0%"></div></div>
@@ -339,22 +349,22 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
 
   <!-- ── MEMORY ── -->
   <div class="tab-content" id="tab-memory">
-    <div class="tab-header">🧠 CONVERSATION MEMORY</div>
+    <div class="tab-header"><span class="msym">psychology</span> CONVERSATION MEMORY</div>
     <hr class="divider"/>
     <div id="memory-content">
-      <div style="font-size:12px;color:var(--txt2);padding:20px 0">no memory yet — memory auto-compresses every 10 turns</div>
+      <div style="font-size:16px;color:var(--txt2);padding:20px 0">no memory yet — memory auto-compresses every 10 turns</div>
     </div>
     <hr class="divider"/>
     <div class="section-label">Manual summarise</div>
     <div class="btn-row">
-      <button class="btn" id="summarise-now-btn">🧠 SUMMARISE NOW</button>
+      <button class="btn" id="summarise-now-btn"><span class="msym">psychology</span> SUMMARISE NOW</button>
     </div>
     <div id="summarise-status"></div>
   </div>
 
   <!-- ── TRANSLATE ── -->
   <div class="tab-content" id="tab-translate">
-    <div class="tab-header">⇌ TRANSLATE</div>
+    <div class="tab-header"><span class="msym">translate</span> TRANSLATE</div>
     <hr class="divider"/>
     <div class="lang-row">
       <div>
@@ -368,7 +378,7 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
           <option value="ml-IN">Malayalam</option>
         </select>
       </div>
-      <button class="swap-btn" id="tr-swap" title="swap languages">⇌</button>
+      <button class="swap-btn" id="tr-swap" title="swap languages"><span class="msym">swap_horiz</span></button>
       <div>
         <div class="section-label">To</div>
         <select class="field" id="tr-to" style="width:100%">
@@ -384,7 +394,7 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
     <div class="section-label">Input text</div>
     <textarea class="big" id="tr-input" placeholder="type or paste text to translate…" style="min-height:100px"></textarea>
     <div class="btn-row">
-      <button class="btn" id="tr-go-btn">⇌ TRANSLATE</button>
+      <button class="btn" id="tr-go-btn"><span class="msym">translate</span> TRANSLATE</button>
     </div>
     <div id="tr-result-area"></div>
     <hr class="divider"/>
@@ -395,7 +405,7 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
 
   <!-- ── SEARCH ── -->
   <div class="tab-content" id="tab-search">
-    <div class="tab-header">⌕ SEARCH MESSAGES</div>
+    <div class="tab-header"><span class="msym">search</span> SEARCH MESSAGES</div>
     <hr class="divider"/>
     <input class="field" id="search-q" placeholder="search chat history…" style="margin-bottom:10px"/>
     <div id="search-results"></div>
@@ -403,12 +413,12 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
 
   <!-- ── VOICE ── -->
   <div class="tab-content" id="tab-voice">
-    <div class="tab-header">⏺ VOICE</div>
+    <div class="tab-header"><span class="msym">mic</span> VOICE</div>
     <hr class="divider"/>
     <div class="voice-panel">
       <div class="section-label" style="text-align:center;margin-bottom:12px">Speech → Text</div>
-      <div class="mic-btn" id="mic-btn">🎤</div>
-      <div style="font-size:11px;color:var(--txt2)" id="mic-status">click to start recording</div>
+      <div class="mic-btn" id="mic-btn"><span class="msym">mic</span></div>
+      <div style="font-size:14px;color:var(--txt2)" id="mic-status">click to start recording</div>
       <div class="section-label" style="margin-top:12px">STT Language</div>
       <select class="field" id="stt-lang" style="margin-top:4px;width:180px">
         <option value="en-IN">English</option>
@@ -422,8 +432,8 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
     <div class="section-label">Transcription</div>
     <textarea class="big" id="stt-result" placeholder="transcription will appear here…" style="min-height:80px" readonly></textarea>
     <div class="btn-row">
-      <button class="btn" id="stt-to-chat">↗ send to chat</button>
-      <button class="btn" id="stt-clear">✕ clear</button>
+      <button class="btn" id="stt-to-chat"><span class="msym">north_east</span> send to chat</button>
+      <button class="btn" id="stt-clear"><span class="msym">close</span> clear</button>
     </div>
     <hr class="divider"/>
     <div class="tts-section">
@@ -438,7 +448,7 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
           <option value="kn-IN">Kannada</option>
           <option value="ml-IN">Malayalam</option>
         </select>
-        <button class="btn" id="tts-go-btn">🔊 SPEAK</button>
+        <button class="btn" id="tts-go-btn"><span class="msym">volume_up</span> SPEAK</button>
       </div>
       <div id="tts-audio-area"></div>
     </div>
@@ -446,25 +456,25 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
 
   <!-- ── UPLOAD ── -->
   <div class="tab-content" id="tab-upload">
-    <div class="tab-header">⊕ UPLOAD FILE</div>
+    <div class="tab-header"><span class="msym">upload_file</span> UPLOAD FILE</div>
     <hr class="divider"/>
     <div class="drop-zone" id="drop-zone">
-      <div class="drop-icon">📎</div>
+      <div class="drop-icon"><span class="msym">attach_file</span></div>
       <div class="drop-label">drag & drop files here, or click to browse</div>
-      <div style="font-size:10px;color:var(--txt2);margin-top:4px">supports images, PDFs, text files</div>
+      <div style="font-size:13px;color:var(--txt2);margin-top:4px">supports images, PDFs, text files</div>
       <input type="file" id="file-input" multiple style="display:none" accept="image/*,.pdf,.txt,.md,.csv,.json"/>
     </div>
     <div class="file-list" id="file-list"></div>
     <div class="btn-row" id="upload-actions" style="display:none">
-      <button class="btn" id="send-files-btn">↗ attach to next message</button>
-      <button class="btn danger" id="clear-files-btn">✕ clear all</button>
+      <button class="btn" id="send-files-btn"><span class="msym">attach_file</span> attach to next message</button>
+      <button class="btn danger" id="clear-files-btn"><span class="msym">close</span> clear all</button>
     </div>
     <div id="upload-status"></div>
   </div>
 
   <!-- ── STATS ── -->
   <div class="tab-content" id="tab-stats">
-    <div class="tab-header">⎍ STATS</div>
+    <div class="tab-header"><span class="msym">bar_chart</span> STATS</div>
     <hr class="divider"/>
     <div class="metric-grid" id="metric-grid"></div>
     <div class="section-label" style="margin-top:16px">Token usage per turn</div>
@@ -473,42 +483,42 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
       <div class="chart-x" id="chart-x"></div>
     </div>
     <div class="btn-row">
-      <button class="btn" id="export-stats-btn">↓ export CSV</button>
+      <button class="btn" id="export-stats-btn"><span class="msym">download</span> export CSV</button>
     </div>
   </div>
 
   <!-- ── FAVOURITES ── -->
   <div class="tab-content" id="tab-favs">
-    <div class="tab-header">♡ FAVOURITES</div>
+    <div class="tab-header"><span class="msym">favorite</span> FAVOURITES</div>
     <hr class="divider"/>
     <div id="favs-list">
-      <div style="font-size:12px;color:var(--txt2);padding:20px 0">no favourites saved yet</div>
+      <div style="font-size:16px;color:var(--txt2);padding:20px 0">no favourites saved yet</div>
     </div>
     <div class="btn-row">
-      <button class="btn" id="export-favs-btn" style="display:none">↓ export favourites</button>
+      <button class="btn" id="export-favs-btn" style="display:none"><span class="msym">download</span> export favourites</button>
     </div>
   </div>
 
   <!-- ── TEMPLATES ── -->
   <div class="tab-content" id="tab-templates">
-    <div class="tab-header">⊞ PROMPT TEMPLATES</div>
-    <div style="font-size:11px;color:var(--txt2);margin-bottom:12px">click any template to load it into the editor, fill in placeholders, then send to chat</div>
+    <div class="tab-header"><span class="msym">dashboard</span> PROMPT TEMPLATES</div>
+    <div style="font-size:14px;color:var(--txt2);margin-bottom:12px">click any template to load it into the editor, fill in placeholders, then send to chat</div>
     <hr class="divider"/>
-    <input class="field" id="tmpl-search" placeholder="🔍 search templates…" style="margin-bottom:12px"/>
+    <input class="field" id="tmpl-search" placeholder="search templates…" style="margin-bottom:12px"/>
     <div id="tmpl-grid" style="overflow-y:auto;flex:1"></div>
     <hr class="divider" style="margin-top:8px"/>
     <div class="section-label">Template editor</div>
     <textarea class="big" id="tmpl-editor" placeholder="select a template above or write your own prompt here…" style="min-height:120px;margin-top:5px"></textarea>
     <div class="btn-row">
-      <button class="btn" id="tmpl-send">📤 SEND TO CHAT</button>
-      <button class="btn" id="tmpl-sys">📋 SET AS SYSTEM PROMPT</button>
-      <button class="btn" id="tmpl-clear">✕ CLEAR</button>
+      <button class="btn" id="tmpl-send"><span class="msym">north_east</span> SEND TO CHAT</button>
+      <button class="btn" id="tmpl-sys"><span class="msym">description</span> SET AS SYSTEM PROMPT</button>
+      <button class="btn" id="tmpl-clear"><span class="msym">close</span> CLEAR</button>
     </div>
   </div>
 
   <!-- ── SETTINGS ── -->
   <div class="tab-content" id="tab-settings">
-    <div class="tab-header">⚙ Settings</div>
+    <div class="tab-header"><span class="msym">settings</span> Settings</div>
     <hr class="divider"/>
     <div class="two-col">
       <div>
@@ -518,7 +528,7 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
           <button class="btn" id="save-api-btn">Save</button>
           <button class="btn danger" id="clear-api-btn">Clear</button>
         </div>
-        <div id="api-key-status" style="font-size:10px;color:var(--txt2);margin-top:4px"></div>
+        <div id="api-key-status" style="font-size:13px;color:var(--txt2);margin-top:4px"></div>
 
         <div class="section-label" style="margin-top:12px">System Prompt Preset</div>
         <div class="preset-select">
@@ -567,7 +577,7 @@ html[data-theme="light"] #send-btn:hover{background:#000;color:var(--accent)}
         <hr class="divider"/>
         <div class="metric-grid" id="settings-metrics"></div>
         <div class="btn-row" style="margin-top:8px">
-          <button class="btn" id="export-favs-settings">↓ export favs</button>
+          <button class="btn" id="export-favs-settings"><span class="msym">download</span> export favs</button>
         </div>
       </div>
     </div>
@@ -587,12 +597,12 @@ const LANG_NAMES = {
 };
 
 const PRESET_PROMPTS = {
-  '🤖 Default': "You are a helpful, concise AI assistant. Always format your responses using HTML tags only — never use markdown syntax like ** or ##. Use <b> for bold, <i> for italic, <br> for line breaks, <ul><li> for lists, <table border='1'> for tables, <code> for inline code, <pre><code> for code blocks. Do not wrap responses in ```html``` blocks, just output raw HTML directly.",
-  '💻 Coder': "You are an expert programmer. Always format responses in HTML. Use <pre><code> for all code blocks, <b> for key terms, <br> for spacing. Never use markdown.",
-  '🎓 Tutor': "You are a patient tutor. Format all responses in HTML using <b> for key concepts, <ul><li> for steps, <br> for spacing. Never use markdown.",
-  '✍️ Writer': "You are a creative writing assistant. Format responses in HTML using <b>, <i>, <br> tags. Never use markdown.",
-  '🔬 Researcher': "You are a research assistant. Format responses in HTML using <b>, <ul><li>, <table> for structured data. Never use markdown.",
-  '😂 Comedian': "You are a witty AI. Format responses in HTML using <b> and <i> for emphasis. Never use markdown."
+  'Default': "You are a helpful, concise AI assistant. Always format your responses using HTML tags only — never use markdown syntax like ** or ##. Use <b> for bold, <i> for italic, <br> for line breaks, <ul><li> for lists, <table border='1'> for tables, <code> for inline code, <pre><code> for code blocks. Do not wrap responses in ```html``` blocks, just output raw HTML directly.",
+  'Coder': "You are an expert programmer. Always format responses in HTML. Use <pre><code> for all code blocks, <b> for key terms, <br> for spacing. Never use markdown.",
+  'Tutor': "You are a patient tutor. Format all responses in HTML using <b> for key concepts, <ul><li> for steps, <br> for spacing. Never use markdown.",
+  'Writer': "You are a creative writing assistant. Format responses in HTML using <b>, <i>, <br> tags. Never use markdown.",
+  'Researcher': "You are a research assistant. Format responses in HTML using <b>, <ul><li>, <table> for structured data. Never use markdown.",
+  'Comedian': "You are a witty AI. Format responses in HTML using <b> and <i> for emphasis. Never use markdown."
 };
 
 const PAGE_ACCENTS = {
@@ -609,46 +619,46 @@ const PAGE_ACCENTS = {
 };
 
 const SUGGESTIONS = [
-  {icon:'✍️',title:'WRITE',prompt:'Write a short poem about the monsoon season in India'},
-  {icon:'🧠',title:'EXPLAIN',prompt:'Explain quantum entanglement like I\'m 15 years old'},
-  {icon:'🐛',title:'DEBUG',prompt:"What's wrong with this Python code: `print('hello'`"},
-  {icon:'💡',title:'BRAINSTORM',prompt:'Give me 5 unique startup ideas for 2025 in the AI space'},
+  {icon:'edit',title:'WRITE',prompt:'Write a short poem about the monsoon season in India'},
+  {icon:'psychology',title:'EXPLAIN',prompt:'Explain quantum entanglement like I\'m 15 years old'},
+  {icon:'bug_report',title:'DEBUG',prompt:"What's wrong with this Python code: `print('hello'`"},
+  {icon:'lightbulb',title:'BRAINSTORM',prompt:'Give me 5 unique startup ideas for 2025 in the AI space'},
 ];
 
 const PROMPT_TEMPLATES = {
-  '✉️ Email':[
+  'Email':[
     {name:'Professional Email',tags:['email','work'],prompt:'Write a professional email to {recipient} about {topic}. Keep it concise and polite.'},
     {name:'Follow-up Email',tags:['email','follow-up'],prompt:'Write a follow-up email for a meeting/conversation about {topic}. Reference the previous discussion and suggest next steps.'},
     {name:'Apology Email',tags:['email','apology'],prompt:'Write a sincere apology email to {recipient} regarding {issue}. Acknowledge the problem and offer a solution.'},
     {name:'Cold Outreach Email',tags:['email','sales'],prompt:'Write a cold outreach email to {recipient} introducing myself and my product/service {product}. Make it compelling but not pushy.'},
   ],
-  '💻 Code':[
+  'Code':[
     {name:'Code Review',tags:['code','review'],prompt:'Review the following code for bugs, performance issues, and best practices. Suggest improvements:\n\n```\n{code}\n```'},
     {name:'Explain Code',tags:['code','explain'],prompt:'Explain what this code does step by step, as if explaining to a junior developer:\n\n```\n{code}\n```'},
     {name:'Write Unit Tests',tags:['code','testing'],prompt:'Write comprehensive unit tests for the following function/class:\n\n```\n{code}\n```'},
     {name:'Refactor Code',tags:['code','refactor'],prompt:'Refactor this code to be cleaner, more readable, and follow best practices:\n\n```\n{code}\n```'},
     {name:'Debug This Error',tags:['code','debug'],prompt:'I\'m getting this error: {error}\n\nHere is my code:\n\n```\n{code}\n```\n\nWhat is causing it and how do I fix it?'},
   ],
-  '📝 Writing':[
+  'Writing':[
     {name:'Blog Post Outline',tags:['writing','blog'],prompt:'Create a detailed blog post outline for the topic: {topic}. Include an intro, 5 main sections with subpoints, and a conclusion.'},
     {name:'Summarise Article',tags:['writing','summary'],prompt:'Summarise the following article in 3-5 bullet points, highlighting the key takeaways:\n\n{article}'},
     {name:'Improve Writing',tags:['writing','edit'],prompt:'Improve the clarity, flow, and grammar of this text while keeping the original meaning:\n\n{text}'},
     {name:'LinkedIn Post',tags:['writing','social'],prompt:'Write an engaging LinkedIn post about {topic}. Make it professional, insightful, and end with a question to drive engagement.'},
     {name:'Product Description',tags:['writing','marketing'],prompt:'Write a compelling product description for {product}. Highlight key features, benefits, and include a call to action.'},
   ],
-  '🧠 Analysis':[
+  'Analysis':[
     {name:'SWOT Analysis',tags:['analysis','strategy'],prompt:'Perform a SWOT analysis (Strengths, Weaknesses, Opportunities, Threats) for {subject}. Present it in a structured table format.'},
     {name:'Pros & Cons',tags:['analysis','decision'],prompt:'List the pros and cons of {topic} in a balanced, objective way. Include at least 5 points on each side.'},
     {name:'Compare Options',tags:['analysis','compare'],prompt:'Compare {option1} vs {option2} across these dimensions: features, cost, ease of use, scalability, and best use cases.'},
     {name:'Root Cause Analysis',tags:['analysis','problem'],prompt:'Perform a root cause analysis for this problem: {problem}. Use the 5 Whys technique and suggest solutions.'},
   ],
-  '🎓 Learning':[
+  'Learning':[
     {name:"Explain Like I'm 5",tags:['learn','simple'],prompt:'Explain {concept} in the simplest possible terms, as if explaining to a 5-year-old. Use analogies and examples.'},
     {name:'Study Plan',tags:['learn','plan'],prompt:'Create a 30-day study plan to learn {subject}. Break it into weekly goals with daily tasks and recommended resources.'},
     {name:'Quiz Me',tags:['learn','quiz'],prompt:'Create 10 multiple-choice quiz questions about {topic} with 4 options each. Mark the correct answer and provide a brief explanation.'},
     {name:'Flashcards',tags:['learn','flashcard'],prompt:'Create 10 flashcard-style Q&A pairs for studying {topic}. Format as Question: / Answer: pairs.'},
   ],
-  '🚀 Productivity':[
+  'Productivity':[
     {name:'Meeting Agenda',tags:['productivity','meeting'],prompt:'Create a structured meeting agenda for a {duration} meeting about {topic}. Include time allocations for each item.'},
     {name:'Action Items',tags:['productivity','tasks'],prompt:'Extract all action items from this meeting notes/text and format them as a task list with owner and deadline fields:\n\n{notes}'},
     {name:'Project Kickoff',tags:['productivity','project'],prompt:'Write a project kickoff document for {project_name}. Include: objective, scope, timeline, team roles, risks, and success metrics.'},
@@ -661,7 +671,7 @@ let state = {
   accent: '#b6e5cf',
   lightMode: false,
   cliMode: false,
-  systemPrompt: PRESET_PROMPTS['🤖 Default'],
+  systemPrompt: PRESET_PROMPTS['Default'],
   temperature: 0.7,
   maxTokens: 1024,
   streaming: true,
@@ -726,8 +736,8 @@ function applyTheme() {
     root.style.setProperty('--sbg', '#000000');
     root.style.setProperty('--surf', '#000000');
     root.style.setProperty('--bdr', 'rgba(255,255,255,0.28)');
-    root.style.setProperty('--txt', '#ffffff');
-    root.style.setProperty('--txt2', 'rgba(255,255,255,0.55)');
+    root.style.setProperty('--txt', 'var(--accent)');
+    root.style.setProperty('--txt2', 'color-mix(in srgb, var(--accent) 62%, transparent)');
     root.style.setProperty('--soft', 'color-mix(in srgb, var(--accent) 16%, transparent)');
     root.style.setProperty('--line', 'color-mix(in srgb, var(--accent) 45%, transparent)');
   }
@@ -735,21 +745,23 @@ function applyTheme() {
   if (cb) cb.checked = lm;
   const lbl = document.getElementById('theme-toggle-label');
   if (lbl) lbl.textContent = lm ? 'Dark mode' : 'Light mode';
+  const tic = document.getElementById('theme-toggle-msym');
+  if (tic) tic.textContent = lm ? 'dark_mode' : 'light_mode';
 }
 
 // ═══════════════════════════════════════════════════════
 // NAVIGATION
 // ═══════════════════════════════════════════════════════
 const NAV_ITEMS = [
-  {id:'chat',   icon:'○', label:'Chat'},
-  {id:'memory', icon:'◑', label:'Memory'},
-  {id:'translate',icon:'⇌',label:'Translate'},
-  {id:'search', icon:'⌕', label:'Search'},
-  {id:'voice',  icon:'⏺', label:'Voice'},
-  {id:'upload', icon:'⊕', label:'Upload'},
-  {id:'stats',  icon:'⎍', label:'Stats'},
-  {id:'favs',   icon:'♡', label:'Favourites'},
-  {id:'templates',icon:'⊞',label:'Templates'},
+  {id:'chat',   icon:'chat', label:'Chat'},
+  {id:'memory', icon:'psychology', label:'Memory'},
+  {id:'translate',icon:'translate',label:'Translate'},
+  {id:'search', icon:'search', label:'Search'},
+  {id:'voice',  icon:'mic', label:'Voice'},
+  {id:'upload', icon:'upload_file', label:'Upload'},
+  {id:'stats',  icon:'bar_chart', label:'Stats'},
+  {id:'favs',   icon:'favorite', label:'Favourites'},
+  {id:'templates',icon:'dashboard',label:'Templates'},
 ];
 
 function buildNav() {
@@ -760,13 +772,13 @@ function buildNav() {
     btn.className = 'nav-item' + (state.activeTab === n.id ? ' active' : '');
     btn.dataset.tab = n.id;
     btn.title = n.label;
-    btn.innerHTML = `<span class="nav-icon">${n.icon}</span><span class="nav-label">${n.label}</span>`;
+    btn.innerHTML = `<span class="nav-icon"><span class="msym">${n.icon}</span></span><span class="nav-label">${n.label}</span>`;
     btn.onclick = () => switchTab(n.id);
     list.appendChild(btn);
   });
   const sb = document.getElementById('sidebar');
   sb.classList.toggle('expanded', !state.sidebarCollapsed);
-  document.getElementById('sidebar-toggle-icon').textContent = state.sidebarCollapsed ? '›' : '‹';
+  document.getElementById('sidebar-toggle-msym').textContent = state.sidebarCollapsed ? 'chevron_right' : 'chevron_left';
   const settingsBtn = document.getElementById('nav-settings-btn');
   settingsBtn.className = 'nav-item' + (state.activeTab === 'settings' ? ' active' : '');
   document.getElementById('session-panel').style.display = state.sidebarCollapsed ? 'none' : '';
@@ -821,7 +833,7 @@ function renderSessions() {
     const isActive = parseInt(id) === cur;
     const btn = document.createElement('button');
     btn.className = 'session-btn' + (isActive ? ' active' : '');
-    btn.textContent = `${isActive ? '▶ ' : ''}${s.name} (${s.messages.length})`;
+    btn.textContent = `${s.name} (${s.messages.length})`;
     btn.onclick = async () => {
       if (!isActive) {
         await saveCurrentSession();
@@ -833,7 +845,7 @@ function renderSessions() {
     if (Object.keys(sess).length > 1) {
       const del = document.createElement('button');
       del.className = 'session-del';
-      del.textContent = '✕';
+      del.innerHTML = '<span class="msym">close</span>';
       del.onclick = async () => {
         if (isActive) {
           const other = Object.keys(sess).find(k => parseInt(k) !== cur);
@@ -908,14 +920,14 @@ function renderMessages() {
     if (msg.role === 'user') {
       const row = document.createElement('div');
       row.className = 'msg-user';
-      row.innerHTML = `<div class="bubble-user">${escapeHtml(msg.content)}</div><div class="avatar">👤</div>`;
+      row.innerHTML = `<div class="bubble-user">${escapeHtml(msg.content)}</div><div class="avatar"><span class="msym">person</span></div>`;
       container.appendChild(row);
     } else {
       const row = document.createElement('div');
       row.className = 'msg-assistant';
       const avatar = document.createElement('div');
       avatar.className = 'avatar';
-      avatar.textContent = state.cliMode ? '>' : '🤖';
+      avatar.innerHTML = state.cliMode ? '>' : '<span class="msym">smart_toy</span>';
       const wrap = document.createElement('div');
       wrap.style.flex = '1';
       const bubble = document.createElement('div');
@@ -924,9 +936,9 @@ function renderMessages() {
       const actions = document.createElement('div');
       actions.className = 'msg-actions';
       actions.innerHTML = `
-        <button class="msg-btn" data-idx="${idx}" data-action="fav">⭐</button>
-        <button class="msg-btn" data-idx="${idx}" data-action="tts">🔊</button>
-        <button class="msg-btn" data-idx="${idx}" data-action="tr">🌐</button>
+        <button class="msg-btn" data-idx="${idx}" data-action="fav"><span class="msym">star</span></button>
+        <button class="msg-btn" data-idx="${idx}" data-action="tts"><span class="msym">volume_up</span></button>
+        <button class="msg-btn" data-idx="${idx}" data-action="tr"><span class="msym">language</span></button>
       `;
       wrap.appendChild(bubble);
       wrap.appendChild(actions);
@@ -934,7 +946,7 @@ function renderMessages() {
       if (msg.translation) {
         const trBlock = document.createElement('div');
         trBlock.className = 'tr-block';
-        trBlock.innerHTML = `<div class="tr-block-label">🌐 ${msg.translation.lang.toUpperCase()}</div><div class="tr-block-text">${escapeHtml(msg.translation.text)}</div>`;
+        trBlock.innerHTML = `<div class="tr-block-label"><span class="msym">language</span> ${msg.translation.lang.toUpperCase()}</div><div class="tr-block-text">${escapeHtml(msg.translation.text)}</div>`;
         wrap.appendChild(trBlock);
       }
       // translate picker
@@ -942,7 +954,7 @@ function renderMessages() {
         const picker = document.createElement('div');
         picker.className = 'tr-picker';
         const sel = document.createElement('select');
-        sel.style.cssText = 'background:var(--bg);border:1px solid var(--bdr);color:var(--txt);font-family:var(--font);font-size:11px;padding:3px 6px;cursor:pointer';
+        sel.style.cssText = 'background:var(--bg);border:1px solid var(--bdr);color:var(--txt);font-family:var(--font);font-size:14px;padding:3px 6px;cursor:pointer';
         ['Hindi','Tamil','Telugu','Kannada','Malayalam'].forEach(l => {
           const o = document.createElement('option'); o.value = l; o.textContent = l; sel.appendChild(o);
         });
@@ -952,7 +964,7 @@ function renderMessages() {
         goBtn.onclick = () => translateMsg(idx, sel.value);
         const closeBtn = document.createElement('button');
         closeBtn.className = 'msg-btn';
-        closeBtn.textContent = '✕';
+        closeBtn.innerHTML = '<span class="msym">close</span>';
         closeBtn.onclick = () => { c.messages[idx].showTrPicker = false; renderMessages(); };
         picker.appendChild(sel); picker.appendChild(goBtn); picker.appendChild(closeBtn);
         wrap.appendChild(picker);
@@ -1008,7 +1020,7 @@ function buildSuggestions() {
   SUGGESTIONS.forEach(s => {
     const btn = document.createElement('button');
     btn.className = 'sug-btn';
-    btn.innerHTML = `${s.icon} ${s.title}`;
+    btn.innerHTML = `<span class="msym">${s.icon}</span> ${s.title}`;
     btn.title = s.prompt;
     btn.onclick = () => sendMessage(s.prompt);
     grid.appendChild(btn);
@@ -1053,7 +1065,7 @@ async function sendMessage(prompt) {
   // show shimmer
   const shimDiv = document.createElement('div');
   shimDiv.className = 'msg-assistant';
-  shimDiv.innerHTML = `<div class="avatar">${state.cliMode ? '>' : '🤖'}</div><div class="shimmer"><div class="shimmer-line long"></div><div class="shimmer-line medium"></div><div class="shimmer-line short"></div></div>`;
+  shimDiv.innerHTML = `<div class="avatar">${state.cliMode ? '>' : '<span class="msym">smart_toy</span>'}</div><div class="shimmer"><div class="shimmer-line long"></div><div class="shimmer-line medium"></div><div class="shimmer-line short"></div></div>`;
   document.getElementById('chat-messages').appendChild(shimDiv);
   scrollChat();
 
@@ -1086,7 +1098,7 @@ async function sendMessage(prompt) {
       } catch(e) {}
     }
   } catch(e) {
-    c.messages.push({role:'assistant', content: `<span style="color:#ee8d96">❌ ${e.message}</span>`});
+    c.messages.push({role:'assistant', content: `<span style="color:#ee8d96"><span class="msym">error</span> ${e.message}</span>`});
   }
 
   shimDiv.remove();
@@ -1147,8 +1159,8 @@ async function handleInlineCommand(input) {
   if (cmd === '/speak') {
     const lastA = [...c.messages].reverse().find(m=>m.role==='assistant');
     if (!lastA) { showCmdResult('error','ERROR','No assistant reply to speak.'); return; }
-    showCmdResult('info','SPEAK','🔊 Playing last reply<span class="loading-dots"></span>');
-    try { await doTTS(stripTags(lastA.content)); showCmdResult('info','SPEAK','🔊 Done.'); } catch(e) { showCmdResult('error','TTS ERROR',e.message); }
+    showCmdResult('info','SPEAK','Playing last reply<span class="loading-dots"></span>');
+    try { await doTTS(stripTags(lastA.content)); showCmdResult('info','SPEAK','Done.'); } catch(e) { showCmdResult('error','TTS ERROR',e.message); }
     return;
   }
   if (cmd === '/translate') {
@@ -1181,7 +1193,7 @@ async function handleInlineCommand(input) {
 // API CALLS
 // ═══════════════════════════════════════════════════════
 async function callSarvamChat(messages) {
-  if (!state.apiKey) throw new Error('No API key set. Go to ⚙ Settings.');
+  if (!state.apiKey) throw new Error('No API key set. Go to Settings.');
   const res = await fetch(`${SARVAM_BASE}/chat/completions`, {
     method:'POST',
     headers:{'api-subscription-key':state.apiKey,'Content-Type':'application/json'},
@@ -1264,7 +1276,7 @@ function renderMemory() {
       c.memorySummary=''; c.lastSummarised=0; renderMemory(); renderMessages();
     };
   } else {
-    el.innerHTML = `<div style="font-size:12px;color:var(--txt2);padding:20px 0">no memory yet — memory auto-compresses every 10 turns</div>`;
+    el.innerHTML = `<div style="font-size:16px;color:var(--txt2);padding:20px 0">no memory yet — memory auto-compresses every 10 turns</div>`;
   }
 }
 
@@ -1318,7 +1330,7 @@ function renderTranslateHistory() {
   el.innerHTML = filtered.slice(0,10).map(h=>`
     <div class="search-result" style="margin-top:6px">
       <div class="search-role">${LANG_NAMES[h.from]||h.from} → ${LANG_NAMES[h.to]||h.to}</div>
-      <div class="search-snippet" style="font-size:11px;color:var(--txt2)">${escapeHtml(h.input.slice(0,80))}</div>
+      <div class="search-snippet" style="font-size:14px;color:var(--txt2)">${escapeHtml(h.input.slice(0,80))}</div>
       <div class="search-snippet" style="margin-top:4px">${escapeHtml(h.output.slice(0,120))}</div>
     </div>
   `).join('');
@@ -1333,9 +1345,9 @@ function renderSearch() {
   const q = document.getElementById('search-q').value.toLowerCase().trim();
   const el = document.getElementById('search-results');
   const c = curSess();
-  if (!q) { el.innerHTML = '<div style="font-size:12px;color:var(--txt2);padding:10px 0">type to search messages…</div>'; return; }
+  if (!q) { el.innerHTML = '<div style="font-size:16px;color:var(--txt2);padding:10px 0">type to search messages…</div>'; return; }
   const results = c.messages.filter(m => stripTags(m.content).toLowerCase().includes(q));
-  if (!results.length) { el.innerHTML = '<div style="font-size:12px;color:var(--txt2);padding:10px 0">no results</div>'; return; }
+  if (!results.length) { el.innerHTML = '<div style="font-size:16px;color:var(--txt2);padding:10px 0">no results</div>'; return; }
   el.innerHTML = results.map(m => {
     const text = stripTags(m.content).slice(0,200);
     const highlighted = text.replace(new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'), match=>`<mark>${match}</mark>`);
@@ -1430,7 +1442,7 @@ function renderFileList() {
   list.innerHTML = state.pendingFiles.map((f,i)=>`
     <div class="file-item">
       <div><div class="file-name">${escapeHtml(f.name)}</div><div class="file-size">${(f.size/1024).toFixed(1)} KB · ${f.type||'unknown'}</div></div>
-      <button class="btn danger" onclick="state.pendingFiles.splice(${i},1);renderFileList()">✕</button>
+      <button class="btn danger" onclick="state.pendingFiles.splice(${i},1);renderFileList()"><span class="msym">close</span></button>
     </div>
   `).join('');
   actions.style.display = state.pendingFiles.length ? '' : 'none';
@@ -1473,7 +1485,7 @@ function renderStats() {
   const chart = document.getElementById('bar-chart');
   const chartX = document.getElementById('chart-x');
   const hist = c.tokenHistory.slice(-20);
-  if (!hist.length) { chart.innerHTML = '<div style="font-size:11px;color:var(--txt2);padding:10px">no data yet</div>'; chartX.innerHTML=''; return; }
+  if (!hist.length) { chart.innerHTML = '<div style="font-size:14px;color:var(--txt2);padding:10px">no data yet</div>'; chartX.innerHTML=''; return; }
   const maxT = Math.max(...hist.map(h=>h.tokens));
   chart.innerHTML = hist.map(h=>{
     const pct = maxT ? (h.tokens/maxT*100) : 0;
@@ -1495,14 +1507,14 @@ function renderFavs() {
   const el = document.getElementById('favs-list');
   const exportBtn = document.getElementById('export-favs-btn');
   if (!state.favourites.length) {
-    el.innerHTML = '<div style="font-size:12px;color:var(--txt2);padding:20px 0">no favourites saved yet</div>';
+    el.innerHTML = '<div style="font-size:16px;color:var(--txt2);padding:20px 0">no favourites saved yet</div>';
     exportBtn.style.display='none'; return;
   }
   exportBtn.style.display='';
   el.innerHTML = state.favourites.map((f,i)=>`
     <div class="fav-item">
       <div class="fav-header">
-        <div class="fav-meta">⭐ response #${i+1} — ${f.split(/\s+/).length} words</div>
+        <div class="fav-meta"><span class="msym">star</span> response #${i+1} — ${f.split(/\s+/).length} words</div>
         <button class="btn danger" onclick="state.favourites.splice(${i},1);renderFavs()">REMOVE</button>
       </div>
       <div class="fav-body">${escapeHtml(f.slice(0,300))}${f.length>300?'…':''}</div>
@@ -1544,7 +1556,7 @@ function renderTemplates() {
         <div class="tmpl-card-name">${t.name}</div>
         <div class="tmpl-tags">${t.tags.map(tag=>`<span class="tag">${tag}</span>`).join('')}</div>
         <div class="tmpl-preview">${escapeHtml(t.prompt.slice(0,80))}${t.prompt.length>80?'…':''}</div>
-        <button class="tmpl-use">USE ↗</button>
+        <button class="tmpl-use">USE <span class="msym">north_east</span></button>
       `;
       card.querySelector('.tmpl-use').onclick = () => {
         document.getElementById('tmpl-editor').value = t.prompt;
@@ -1555,7 +1567,7 @@ function renderTemplates() {
     });
     grid.appendChild(tmplGrid);
   });
-  if (!grid.children.length) grid.innerHTML = '<div style="font-size:12px;color:var(--txt2)">no templates match</div>';
+  if (!grid.children.length) grid.innerHTML = '<div style="font-size:16px;color:var(--txt2)">no templates match</div>';
 }
 
 document.getElementById('tmpl-search').addEventListener('input', renderTemplates);
@@ -1633,7 +1645,7 @@ function buildSettings() {
     state.apiKey = document.getElementById('api-key-input').value;
     await saveUserSettings();
     const s = document.getElementById('api-key-status');
-    s.textContent = state.apiKey ? `● key saved · ${state.apiKey.length} chars` : '';
+    s.textContent = state.apiKey ? `key saved · ${state.apiKey.length} chars` : '';
   };
   document.getElementById('clear-api-btn').onclick = async () => {
     state.apiKey=''; document.getElementById('api-key-input').value='';
@@ -1641,7 +1653,7 @@ function buildSettings() {
     document.getElementById('api-key-status').textContent='';
   };
   if (state.apiKey) document.getElementById('api-key-input').value = state.apiKey;
-  document.getElementById('api-key-status').textContent = state.apiKey ? `● key saved · ${state.apiKey.length} chars` : '';
+  document.getElementById('api-key-status').textContent = state.apiKey ? `key saved · ${state.apiKey.length} chars` : '';
 
   const saved = localStorage.getItem('sarvam_accent');
   if (saved) applyAccent(saved);
